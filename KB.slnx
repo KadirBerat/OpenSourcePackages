@@ -1,1 +1,15 @@
-<Solution />
+<Solution>
+    <Folder Name="/.github/" />
+    <Folder Name="/.github/workflows/" />
+    <Folder Name="/samples/" />
+    <Folder Name="/samples/ImageUploader/" />
+    <Folder Name="/samples/QrBarcodeGenerator/" />
+    <Folder Name="/src/" />
+    <Folder Name="/src/ImageUploader/">
+        <Project Path="src/ImageUploader/KB.ImageUploader.Abstractions/KB.ImageUploader.Abstractions.csproj" />
+    </Folder>
+    <Folder Name="/src/QrBarcodeGenerator/" />
+    <Folder Name="/tests/" />
+    <Folder Name="/tests/ImageUploader/" />
+    <Folder Name="/tests/QrBarcodeGenerator/" />
+</Solution>

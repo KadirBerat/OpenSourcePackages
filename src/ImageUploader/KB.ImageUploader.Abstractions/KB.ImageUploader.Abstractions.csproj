@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net10.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<LangVersion>latest</LangVersion>
+
+		<PackageId>KB.ImageUploader.Abstractions</PackageId>
+		<Title>KB.ImageUploader.Abstractions</Title>
+		<Description>Abstractions for KB Image Uploader packages.</Description>
+		<Authors>KB</Authors>
+		<GeneratePackageOnBuild>false</GeneratePackageOnBuild>
+	</PropertyGroup>
+
+	<ItemGroup>
+	  <Folder Include="Constants\" />
+	  <Folder Include="Enums\" />
+	  <Folder Include="Exceptions\" />
+	  <Folder Include="Interfaces\" />
+	  <Folder Include="Models\" />
+	  <Folder Include="Options\" />
+	</ItemGroup>
+
+</Project>
