@@ -8,12 +8,16 @@
     <Folder Name="/src/ImageUploader/">
         <Project
             Path="src/ImageUploader/KB.ImageUploader.Abstractions/KB.ImageUploader.Abstractions.csproj" />
-        <Project Path="src/ImageUploader/KB.ImageUploader/KB.ImageUploader.csproj" />
+        <Project
+            Path="src/ImageUploader/KB.ImageUploader/KB.ImageUploader.csproj" />
+        <Project
+            Path="src/ImageUploader/KB.ImageUploader.Compression/KB.ImageUploader.Compression.csproj" />
     </Folder>
     <Folder Name="/src/QrBarcodeGenerator/" />
     <Folder Name="/tests/" />
     <Folder Name="/tests/ImageUploader/">
-        <Project Path="tests/ImageUploader/KB.ImageUploader.Tests/KB.ImageUploader.Tests.csproj" />
+        <Project
+            Path="tests/ImageUploader/KB.ImageUploader.Tests/KB.ImageUploader.Tests.csproj" />
     </Folder>
     <Folder Name="/tests/QrBarcodeGenerator/" />
 </Solution>
