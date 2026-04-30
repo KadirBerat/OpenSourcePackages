@@ -18,6 +18,8 @@
     <Folder Name="/tests/ImageUploader/">
         <Project
             Path="tests/ImageUploader/KB.ImageUploader.Tests/KB.ImageUploader.Tests.csproj" />
+        <Project
+            Path="tests/ImageUploader/KB.ImageUploader.Compression.Tests/KB.ImageUploader.Compression.Tests.csproj" />
     </Folder>
     <Folder Name="/tests/QrBarcodeGenerator/" />
 </Solution>
