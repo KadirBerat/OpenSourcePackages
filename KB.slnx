@@ -7,6 +7,7 @@
     <Folder Name="/src/" />
     <Folder Name="/src/ImageUploader/">
         <Project Path="src/ImageUploader/KB.ImageUploader.Abstractions/KB.ImageUploader.Abstractions.csproj" />
+        <Project Path="src/ImageUploader/KB.ImageUploader/KB.ImageUploader.csproj" />
     </Folder>
     <Folder Name="/src/QrBarcodeGenerator/" />
     <Folder Name="/tests/" />
