@@ -26,6 +26,8 @@
             Path="tests/ImageUploader/KB.ImageUploader.Compression.Tests/KB.ImageUploader.Compression.Tests.csproj" />
         <Project
             Path="tests/ImageUploader/KB.ImageUploader.Antivirus.Tests/KB.ImageUploader.Antivirus.Tests.csproj" />
+        <Project
+            Path="tests/ImageUploader/KB.ImageUploader.Security.Tests/KB.ImageUploader.Security.Tests.csproj" />
     </Folder>
     <Folder Name="/tests/QrBarcodeGenerator/" />
 </Solution>
